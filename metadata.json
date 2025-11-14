@@ -1,0 +1,5 @@
+
+{
+  "name": "Cattle Management Dashboard",
+  "description": "A professional and responsive web application for managing cattle data including villages, farmers, and cow badges. The app uses IndexedDB for local data storage, allows for data entry, comprehensive searching, and PDF report generation, all presented in a clean, tab-based interface with right-to-left language support."
+}
